@@ -1,11 +1,8 @@
 # Northway Signal Website
 
-<!-- Badges - Update these URLs after creating your repository -->
-<!--
 [![Build and Push](https://github.com/raolivei/northwaysignal-website/actions/workflows/build-and-push.yml/badge.svg)](https://github.com/raolivei/northwaysignal-website/actions/workflows/build-and-push.yml)
 [![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](VERSION)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
--->
 
 **High-leverage cloud consulting, built for scale.**
 
@@ -150,17 +147,17 @@ docker run -p 8080:5000 ghcr.io/raolivei/northwaysignal-website:latest
 ## Architecture
 
 ```
-┌─────────────┐         ┌──────────────┐
-│   React +   │   HTTP  │   Express    │
-│   Vite      │ ◄─────► │   Server     │
-│  Frontend   │         │              │
-└─────────────┘         └──────────────┘
+┌─────────────┐         ┌──────────┐
+│   React +   │   HTTP  │  Express  │
+│   Vite      │ ◄─────► │ Server   │
+│  Frontend   │         │          │
+└─────────────┘         └──────────┘
                                │
                                ▼
-                        ┌──────────────┐
-                        │   Static     │
-                        │   Assets     │
-                        └──────────────┘
+                        ┌──────────┐
+                        │ Static   │
+                        │ Assets   │
+                        └──────────┘
 ```
 
 **Tech Stack:**
@@ -195,7 +192,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Support
 
 For issues or questions:
-
 1. Check workflow logs in GitHub Actions
 2. Review [CHANGELOG.md](./CHANGELOG.md) for recent changes
 3. Open an issue on GitHub
@@ -203,4 +199,3 @@ For issues or questions:
 ---
 
 **Built with ❤️ for reliable cloud infrastructure**
-
